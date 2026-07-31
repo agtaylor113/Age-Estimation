@@ -46,7 +46,7 @@ age_net.caffemodel
 1. Connect the USB webcam, monitor, and power cable to the Jetson Orin Nano.
 2. Open a terminal through NoMachine or use headed mode.
 3. Clone the project repository.
-`git clone https://github.com/student1/MyProject.git`
+`git clone [https://github.com/student1/MyProject.git](https://github.com/agtaylor113/Age-Estimation.git)`
 4. Navigate to the project folder.
 `cd Estimation`
 5. Run the detection program.
