@@ -2,7 +2,8 @@
 
 My project uses ai, and a webcam, to detect a person's face, and estimate their age group accordingly.
 
-(IMPUT IMAGE)
+<img width="1092" height="679" alt="Screenshot 2026-07-31 at 2 16 14 PM" src="https://github.com/user-attachments/assets/24d9ce6c-d105-4a76-9c5e-83558f1da2a4" />
+
 
 ## The Algorithm
 
@@ -53,4 +54,4 @@ age_net.caffemodel
 `python3 Verify.py`
 6. Press the escape key to exit the program.
 
-(IMPUT VIDEO)
+
