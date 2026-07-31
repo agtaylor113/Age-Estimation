@@ -14,28 +14,43 @@ Then, the webcam starts a livestream and the OpenCV DNN scans for face detection
 Once a face is detected, the age estimation model intervenes and predicts that person's age.
 Lastly, the program draws a box around the persons face, and displays the estimated age group on a livestream.
 
+## Requirements
+### Hardware
+NVIDIA Jetson Orin Nano
+USB webcam
+Monitor
+Power supply
+Keyboard and mouse (optional, if using headed mode instead of NoMachine)
+
+### Software/Libraries
+Install the required libraries
+Python 3
+OpenCV
+Install OpenCV with:
+`pip3 install opencv-python`
+Jetson Utils (included with Jetson Inference)
+Jetson Inference can be installed from: (https://github.com/dusty-nv/jetson-inference/tree/master)
+NoMachine (optional, used to remotely access the Jetson desktop)
+
+### Models
+The project includes these pretrained OpenCV models.
+Face Detection Model
+opencv_face_detector.pbtxt
+opencv_face_detector_uint8.pb
+Age Prediction Model
+age_deploy.prototxt
+age_net.caffemodel
+
 ## Running this project
 
-1.Download the files from github.
-2.Make sure python3 is installed into your Jetson Orin.
-3.Install the required libraries:
-  -Jetson Utils 
-  
-  from jetson_utils import (
-    videoSource,
-    videoOutput,
-    cudaToNumpy,
-    cudaFromNumpy
-)
-  -OpenCV 
-    
-  import cv2
-
-4.Download the model files
-  [Models Link](https://ufile.io/fk3ocjt4)
-5.Connect your webcam to your Jeston Orin
-6.Open the terminal in VS code, or whicher code editor is available to you, and run this code:
-  (insert code)
-7.Webcam will start detecting faces and displaying ages.
+1. Connect the USB webcam, monitor, and power cable to the Jetson Orin Nano.
+2. Open a terminal through NoMachine or use headed mode.
+3. Clone the project repository.
+`git clone https://github.com/student1/MyProject.git`
+4. Navigate to the project folder.
+`cd Estimation`
+5. Run the detection program.
+`python3 Verify.py`
+6. Press the escape key to exit the program.
 
 (IMPUT VIDEO)
